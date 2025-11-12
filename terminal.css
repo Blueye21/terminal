@@ -1,0 +1,59 @@
+:root {
+  --bg: #000;
+  --fg: #fff;
+  --hl: #fff;
+  --font: "Source Code Pro", monospace;
+  --base: 24px;
+  --gap: 30px;
+  --flash: 1s;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font: var(--base) / 1.4 var(--font);
+  padding: var(--gap);
+}
+
+#content {
+  margin-top: calc(var(--base) * 0.8);
+}
+
+.option {
+  width: 100%;
+  padding: 2px 6px;
+  cursor: default;
+}
+.option.selected {
+  background: var(--hl);
+  color: var(--bg);
+}
+
+footer {
+  position: absolute;
+  bottom: 15px;
+}
+
+#flasher {
+  background-color: white;
+  width: 10px;
+  height: 15px;
+  display: inline-block;
+  margin-right: 10px;
+  vertical-align: middle;
+  animation: flash 1s steps(1, end) infinite;
+}
+
+@keyframes flash {
+  0%,
+  100% {
+    visibility: visible;
+  }
+  50% {
+    visibility: hidden;
+  }
+}

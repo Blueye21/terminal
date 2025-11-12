@@ -1,0 +1,1061 @@
+{
+  "regions": [
+    {
+      "id": "f4",
+      "name": "Massachusetts",
+      "locations": [
+        {
+          "id": "vault111",
+          "name": "Vault 111",
+          "terminals": [
+            {
+              "id": "vault111-1",
+              "name": "Vault 111 Monitoring Terminal",
+              "entries": [
+                {
+                  "id": "vault111-1-1",
+                  "title": "Cryogenic Array",
+                  "body": [
+                    "Cryogenic Array: Offline. Premature termination",
+                    "resulting in system failure. Isolated manual and",
+                    "remote overrides detected. Controls disabled."
+                  ]
+                },
+                {
+                  "id": "vault111-1-2",
+                  "title": "Life Support",
+                  "body": [
+                    "Life Support: Offline. Premature termination",
+                    "resulting in system failure. Isolated manual and",
+                    "remote overrides detected. Controls disabled."
+                  ]
+                },
+                {
+                  "id": "vault111-1-3",
+                  "title": "Pod Occupant Status",
+                  "children": [
+                    {
+                      "id": "vault111-1-3-1",
+                      "title": "Pod C1: Empty",
+                      "body": ["Occupant Status: Not applicable."]
+                    },
+                    {
+                      "id": "vault111-1-3-2",
+                      "title": "Pod C2: Mrs. Callahan",
+                      "body": [
+                        "Occupant Status: Deceased. Cause of Death:",
+                        "Asphyxiation due to Life Support failure"
+                      ]
+                    },
+                    {
+                      "id": "vault111-1-3-3",
+                      "title": "Pod C3: Mr. Callahan",
+                      "body": [
+                        "Occupant Status: Deceased. Cause of Death:",
+                        "Asphyxiation due to Life Support failure"
+                      ]
+                    },
+                    {
+                      "id": "vault111-1-3-4",
+                      "title": "Pod C4: Mr. Able",
+                      "body": [
+                        "Occupant Status: Deceased. Cause of Death:",
+                        "Asphyxiation due to Life Support failure"
+                      ]
+                    },
+                    {
+                      "id": "vault111-1-3-5",
+                      "title": "Pod C5: Mrs. Able",
+                      "body": [
+                        "Occupant Status: Deceased. Cause of Death:",
+                        "Asphyxiation due to Life Support failure"
+                      ]
+                    },
+                    {
+                      "id": "vault111-1-3-6",
+                      "title": "Pod C6: Nora and Shaun (infant)",
+                      "body": [
+                        "Occupant Status: Unknown -- Pod Door Manual",
+                        "Override Engaged."
+                      ]
+                    },
+                    {
+                      "id": "vault111-1-3-7",
+                      "title": "Pod C7: Nate",
+                      "body": [
+                        "Occupant Status: Unknown -- Pod Door Manual",
+                        "Override Engaged."
+                      ]
+                    },
+                    {
+                      "id": "vault111-1-3-8",
+                      "title": "Pod C8: Mr. Russell",
+                      "body": [
+                        "Occupant Status: Deceased. Cause of Death:",
+                        "Asphyxiation due to Life Support failure"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "vault111-2",
+              "name": "Security Terminal",
+              "entries": [
+                {
+                  "id": "vault111-2-1",
+                  "title": "VAULT 111 SECURITY INSTRUCTIONS",
+                  "body": [
+                    "CONFIDENTAL CONFIDENTAL CONFIDENTAL",
+                    "SECURITY EYES ONLY | VIOLATION VTP-01011",
+                    " ",
+                    "Vault 111 is designed to test the long-term",
+                    "effects of suspended animation on unaware, human",
+                    "subjects. Security staff are responsible for",
+                    "maintaining installation integrity and monitoring",
+                    "science staff activity.",
+                    " ",
+                    "Under no circumstances are staff allowed to",
+                    "deviate from assigned duties. Insubordination or",
+                    "interference with vault operations are capital",
+                    "offenses. Security staff are authorized to use",
+                    "lethal force."
+                  ]
+                },
+                {
+                  "id": "vault111-2-2",
+                  "title": "Operations Protocol Manual",
+                  "children": [
+                    {
+                      "id": "vault111-2-2-1",
+                      "title": "Resident Admittance",
+                      "body": [
+                        "Upon Activation Notice from Vault-Tec, all",
+                        "personnel are required to report to the Entry Area",
+                        "and assist with admittance of Vault Residents.",
+                        "Security Personnel will maintain order and ensure",
+                        "that no personnel or residents attempt to evacuate",
+                        "the Vault.",
+                        " ",
+                        "Research staff will be responsible for resident",
+                        "intake and escort each to the designated cryogenic",
+                        "pod. Residents not accounted for in the manifest",
+                        "should be asked to step aside and detained",
+                        "forcefully by security if neccesary.",
+                        " ",
+                        "Once all residents have been sealed into their",
+                        "preservation chambers dispose of any detainees.",
+                        "Vault entryway must remain sealed under any",
+                        "circumstances."
+                      ]
+                    },
+                    {
+                      "id": "vault111-2-2-2",
+                      "title": "Staff Duties",
+                      "children": [
+                        {
+                          "id": "vault111-2-2-2-1",
+                          "title": "Science Staff",
+                          "body": [
+                            "Members of the research team must daily monitor",
+                            "the vital signs of cryogenically preserved",
+                            "residents. Cardiopulmonary and cognitive activity",
+                            "in particular must be recorded hourly.",
+                            " ",
+                            "Life-saving intervention is only permitted if",
+                            "greater than 80% of the resident population has",
+                            "perished while in cryogenic suspension, and must",
+                            "not interrupt suspension.",
+                            " ",
+                            "Independent research is encouraged, and left to",
+                            "Overseer discretion."
+                          ]
+                        },
+                        {
+                          "id": "vault111-2-2-2-2",
+                          "title": "Security Personnel",
+                          "body": [
+                            "Security patrols are to be carried out on a",
+                            "constant eight-hour rotation. Security priorities",
+                            "include:",
+                            " ",
+                            "- Monitoring for signs of instrusion",
+                            "- Checking for atmosphere leaks",
+                            "- Settling disputes among personnel",
+                            "- Enforcement of regulations set forth by the",
+                            "Overseer",
+                            "- Enforcement of regulations set forth by Vault-",
+                            "Tec"
+                          ]
+                        },
+                        {
+                          "id": "vault111-2-2-2-3",
+                          "title": "Facility Services & Maintenence",
+                          "body": [
+                            "Due to the nature of Vault 111, personnel will be",
+                            "expected to perform duties outside of their normal",
+                            "qualifications, such as janitorial duties and food",
+                            "preparation.",
+                            " ",
+                            "The exact distribution of these roles is left to",
+                            "Overseer discretion."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "vault111-2-2-3",
+                      "title": "All Clear & Evacuation",
+                      "children": [
+                        {
+                          "id": "vault111-2-2-3-1",
+                          "title": "All-Clear Message",
+                          "body": [
+                            "Following a nuclear event, Vault-Tec will monitor",
+                            "hazards such as radiation levels, enemy invasion,",
+                            "subsequent attacks, and other factors. Once",
+                            "conditions are deemed safe, this terminal will",
+                            "recieve an all-clear notice.",
+                            " ",
+                            "Upon receiving the all-clear notice, Vault-Tec",
+                            "personnel may be evacuated at Overseer discretion.",
+                            "Disregard any notices from organizations or",
+                            "individuals not associated with Vault-Tec,",
+                            "including government and military. Residents are",
+                            "not to be disrupted or evacuated. Vault-Tec will",
+                            "attend to their needs remotely once Vault 111",
+                            "staff has been evacuated."
+                          ]
+                        },
+                        {
+                          "id": "vault111-2-2-3-2",
+                          "title": "Mandatory Shelter Period",
+                          "body": [
+                            "Vault 111 is classified as a short-term",
+                            "assignment. Non-resident personnel are expected",
+                            "to carry out research duties and basic maintenence",
+                            "of the Vault while awaiting the All-Clear signal to evacuate.",
+                            " ",
+                            "In the absence of an All-Clear message from Vault-",
+                            "Tec, the Overseer may elect to evacuate staff",
+                            "after a mandatory shelter period of 180 days of",
+                            "containment. Under no circumstance may Vault 111",
+                            "staff evacuate during this shelter period, unless",
+                            "recieving the All-Clear message from Vault-Tec"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "vault111-2-3",
+                  "title": "Security Logs",
+                  "children": [
+                    {
+                      "id": "vault111-2-3-1",
+                      "title": "October 23, 2077",
+                      "body": [
+                        "God. It finally happened. The world's over. Barely",
+                        "got all the residents inside. Not everyone made",
+                        "it...",
+                        " ",
+                        "Now it's just us and the icebergs. I don't get it.",
+                        "Eggheads tried to explain to me that keeping them",
+                        "frozen is a big experiment. For a better future or",
+                        "something. I don't know. It just doesn't seem",
+                        "right that we were smiling at them all that time",
+                        "before putting them on ice. Shouldn't we have told",
+                        "them something?"
+                      ]
+                    },
+                    {
+                      "id": "vault111-2-3-2",
+                      "title": "December 25, 2077",
+                      "body": [
+                        "Christmas underground. Got together with the rest",
+                        "of the security boys and support staff and had a",
+                        "little party. Best gift that got handed out was a",
+                        "Fancy Lad Snake Cake that wasn't too stale.",
+                        " ",
+                        "None of the scientists came. Overseer wasn't there",
+                        "either. I just don't get them. They hiding",
+                        "something from us? Another company secret only for",
+                        "the higher ups?",
+                        " ",
+                        "Whatever. Just a few more months until the All-",
+                        "Clear is supposed to come through. Then we can",
+                        "start rebuilding."
+                      ]
+                    },
+                    {
+                      "id": "vault111-2-3-3",
+                      "title": "March 14, 2078",
+                      "body": [
+                        "Only a few weeks left in our mandatory shelter",
+                        "period. Everyone's getting stir crazy. Some people",
+                        "are even saying the All-Clear Signal is never",
+                        "coming. We can't stay here much longer, that's for",
+                        "sure. It's not just the fact that I've been",
+                        "staring at the same break room and bunk bed for",
+                        "over six months. It's the fact that we only have",
+                        "enough food left for another few months. Tops.",
+                        " ",
+                        "The Overseer keeps telling everyone to be patient,",
+                        "focus on work. He's definitely keeping us out of",
+                        "the loop. Something bad is going on. I just know",
+                        "it."
+                      ]
+                    },
+                    {
+                      "id": "vault111-2-3-4",
+                      "title": "April 23, 2078",
+                      "body": [
+                        "The main door accessing the vault exit is",
+                        "malfunctioning. Now the only way out is through",
+                        "the Overseer's evacuation tunnel, how convenient",
+                        "for him. He has one of the science team watching",
+                        "the door into his office at all times from a",
+                        "little makeshift checkpoint.",
+                        " ",
+                        "Got invited to a meeting tonight. Support staffers",
+                        "and security only. Sounds like I'm not the only",
+                        "one with an axe to grind."
+                      ]
+                    },
+                    {
+                      "id": "vault111-2-3-5",
+                      "title": "FINAL ENTRY",
+                      "body": [
+                        "No All-Clear from Vault-Tec is coming. We need to",
+                        "leave. We're all but out of food. I almost",
+                        "murdered Stanley for dropping a damn salt cracker",
+                        "on the floor.",
+                        "",
+                        "A handful of us confronted the Overseer about",
+                        "opening up the Vault. I never knew a man that",
+                        "small could shout that loud. Now he's locked",
+                        "himself in his office along with the rest of the",
+                        "science staff. We're supposed to hand over any",
+                        "food, weapons, and medicine we have by tonight, or",
+                        "there's 'going to be consequences.'",
+                        "",
+                        "I've talked to everyone. It's time. One way or",
+                        "another, we're getting out of this Vault."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "vault111-3",
+              "name": "Recreation Terminal",
+              "entries": [
+                {
+                  "id": "vault111-3-1",
+                  "title": "OVERSEER MEMO",
+                  "body": [
+                    "Remember, use of the recreational terminal is a",
+                    "privilege. If work performance declines, this",
+                    "privilege may be revoked. Enjoy responsibly."
+                  ]
+                },
+                {
+                  "id": "vault111-3-2",
+                  "title": "TOP TEN",
+                  "body": [
+                    "1. RIC",
+                    "2. TIM",
+                    "3. TGM",
+                    "4. SAE",
+                    "5. SQV",
+                    "6. TNM",
+                    "7. TCL",
+                    "8. TDT",
+                    "9. SDT",
+                    "10. QQQ"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "vault111-4",
+              "name": "Overseer's Terminal",
+              "entries": [
+                {
+                  "id": "vault111-4-1",
+                  "title": "VAULT 111 OVERSEER INSTRUCTIONS",
+                  "body": [
+                    "CONFIDENTAL CONFIDENTAL CONFIDENTAL",
+                    "OVERSEER EYES ONLY | VIOLATION VTP-01011",
+                    "",
+                    "Vault 111 is designed to test the long-term",
+                    "effects of suspended animation on unaware, human",
+                    "subjects. Your staff will be on short-term",
+                    "assignment to monitor basic cardiopulmonary and",
+                    "cognitive functions. Long-term monitoring will be",
+                    "handled remotely by Vault-Tec technicians.",
+                    "",
+                    "Under no circumstances is suspension allowed to be",
+                    "disrupted. This includes the administration of",
+                    "life saving measures. Your staff is also",
+                    "considered expendable. Insubordination or attempts",
+                    "to evacuate prematurely are capital violations.",
+                    "Unused cryogenic pods are the preferred method for",
+                    "cadaver disposal."
+                  ]
+                },
+                {
+                  "id": "vault111-4-2",
+                  "title": "Cryolator",
+                  "body": [
+                    "I've long dreamed of making cryogenic freezing",
+                    "available in a portable, on-demand form. The",
+                    "Cryolator is my latest attempt. Thankfully we're",
+                    "in no short supply of the chemicals and components",
+                    "I need to tinker with the prototype. It's a nice",
+                    "way to occupy the time as we wait for the All-",
+                    "Clear Signal."
+                  ]
+                },
+                {
+                  "id": "vault111-4-3",
+                  "title": "Operations Protocol Manual",
+                  "children": [
+                    {
+                      "id": "vault111-4-3-1",
+                      "title": "Resident Admittance",
+                      "body": [
+                        "Upon Activation Notice from Vault-Tec, all",
+                        "personnel are required to report to the Entry Area",
+                        "and assist with admittance of Vault Residents.",
+                        "Security Personnel will maintain order and ensure",
+                        "that no personnel or residents attempt to evacuate",
+                        "the Vault.",
+                        " ",
+                        "Research staff will be responsible for resident",
+                        "intake and escort each to the designated cryogenic",
+                        "pod. Residents not accounted for in the manifest",
+                        "should be asked to step aside and detained",
+                        "forcefully by security if neccesary.",
+                        " ",
+                        "Once all residents have been sealed into their",
+                        "preservation chambers dispose of any detainees.",
+                        "Vault entryway must remain sealed under any",
+                        "circumstances."
+                      ]
+                    },
+                    {
+                      "id": "vault111-4-3-2",
+                      "title": "Staff Duties",
+                      "children": [
+                        {
+                          "id": "vault111-4-3-2-1",
+                          "title": "Science Staff",
+                          "body": [
+                            "Members of the research team must daily monitor",
+                            "the vital signs of cryogenically preserved",
+                            "residents. Cardiopulmonary and cognitive activity",
+                            "in particular must be recorded hourly.",
+                            " ",
+                            "Life-saving intervention is only permitted if",
+                            "greater than 80% of the resident population has",
+                            "perished while in cryogenic suspension, and must",
+                            "not interrupt suspension.",
+                            " ",
+                            "Independent research is encouraged, and left to",
+                            "Overseer discretion."
+                          ]
+                        },
+                        {
+                          "id": "vault111-4-3-2-2",
+                          "title": "Security Personnel",
+                          "body": [
+                            "Security patrols are to be carried out on a",
+                            "constant eight-hour rotation. Security priorities",
+                            "include:",
+                            " ",
+                            "- Monitoring for signs of instrusion",
+                            "- Checking for atmosphere leaks",
+                            "- Settling disputes among personnel",
+                            "- Enforcement of regulations set forth by the",
+                            "Overseer",
+                            "- Enforcement of regulations set forth by Vault-",
+                            "Tec"
+                          ]
+                        },
+                        {
+                          "id": "vault111-4-3-2-3",
+                          "title": "Facility Services & Maintenence",
+                          "body": [
+                            "Due to the nature of Vault 111, personnel will be",
+                            "expected to perform duties outside of their normal",
+                            "qualifications, such as janitorial duties and food",
+                            "preparation.",
+                            " ",
+                            "The exact distribution of these roles is left to",
+                            "Overseer discretion."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "vault111-4-3-3",
+                      "title": "All Clear & Evacuation",
+                      "children": [
+                        {
+                          "id": "vault111-4-3-3-1",
+                          "title": "All-Clear Message",
+                          "body": [
+                            "Following a nuclear event, Vault-Tec will monitor",
+                            "hazards such as radiation levels, enemy invasion,",
+                            "subsequent attacks, and other factors. Once",
+                            "conditions are deemed safe, this terminal will",
+                            "recieve an all-clear notice.",
+                            " ",
+                            "Upon receiving the all-clear notice, Vault-Tec",
+                            "personnel may be evacuated at Overseer discretion.",
+                            "Disregard any notices from organizations or",
+                            "individuals not associated with Vault-Tec,",
+                            "including government and military. Residents are",
+                            "not to be disrupted or evacuated. Vault-Tec will",
+                            "attend to their needs remotely once Vault 111",
+                            "staff has been evacuated."
+                          ]
+                        },
+                        {
+                          "id": "vault111-4-3-3-2",
+                          "title": "Mandatory Shelter Period",
+                          "body": [
+                            "Vault 111 is classified as a short-term",
+                            "assignment. Non-resident personnel are expected",
+                            "to carry out research duties and basic maintenence",
+                            "of the Vault while awaiting the All-Clear signal to evacuate.",
+                            " ",
+                            "In the absence of an All-Clear message from Vault-",
+                            "Tec, the Overseer may elect to evacuate staff",
+                            "after a mandatory shelter period of 180 days of",
+                            "containment. Under no circumstance may Vault 111",
+                            "staff evacuate during this shelter period, unless",
+                            "recieving the All-Clear message from Vault-Tec"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "vault111-4-4",
+                  "title": "Overseer's Log",
+                  "children": [
+                    {
+                      "id": "vault111-4-4-1",
+                      "title": "Preparations",
+                      "body": [
+                        "The final staff orientation is complete, all but a",
+                        "few of the residents down in Sanctuary Hills have",
+                        "been enrolled, and several from Concord as well.",
+                        "Vault-Tec supervisors came up this week to do a",
+                        "technical review with me. This Vault is ready to",
+                        "open.",
+                        "",
+                        "I can only imagine what wonders our residents will",
+                        "get to witness. The notion of leaping forward in",
+                        "time - I almost wish I could join them and see the",
+                        "promise of our future realized."
+                      ]
+                    },
+                    {
+                      "id": "vault111-4-4-2",
+                      "title": "October 23",
+                      "body": [
+                        "It's happened. We were lucky that most of the",
+                        "staff was nearby when the early warning came",
+                        "through. We had less notice than expected, but",
+                        "only Nordhagen was missing when we sealed the",
+                        "entrance.",
+                        "",
+                        "Resident Admittance went smoothly. Everyone made",
+                        "it, even the family that waited until the last",
+                        "minute. I was worried there would be more",
+                        "suspicion, but things happened so fast for these",
+                        "people. They must have been too overwhelmed to",
+                        "question the cryogenic pods."
+                      ]
+                    },
+                    {
+                      "id": "vault111-4-4-3",
+                      "title": "Systems Malfunction",
+                      "body": [
+                        "Strange issue today with Pod C3. Subject appeared",
+                        "to be having heart palpatations. Nothing life-",
+                        "threatening, but unusual. We realized almost far too",
+                        "late that the pod was malfunctioning. The",
+                        "cryogenic array almost starting thawing her out.",
+                        "",
+                        "We're not sure, but I suspect a hiccup in Vault-",
+                        "Tec's remote override systems may have sent an",
+                        "errant signal. We'll have to keep an eye out. I",
+                        "only hope their systems are reliable once we",
+                        "evacuate the staff."
+                      ]
+                    },
+                    {
+                      "id": "vault111-4-4-4",
+                      "title": "Supplies Running Low",
+                      "body": [
+                        "There's been no All-Clear Signal yet, even though",
+                        "we're nearing the end of the 180 day Mandatory",
+                        "Shelter Period. Supplies were never intended to",
+                        "last much more than that, and despite my best",
+                        "efforts, people are beginning to question what",
+                        "we're doing down here.",
+                        "",
+                        "If people think we can just leave when the 180",
+                        "days are up, they're insane. The radioactive",
+                        "exposure would still be potent enough to fry",
+                        "everyone if the Vault seals are breached that",
+                        "early. The whole point of the All-Clear was to",
+                        "receive additional instructions from the main",
+                        "office.",
+                        "",
+                        "I don't know what to do. I can't pen the Vault. I",
+                        "can't expect our supplies to last forever. I just",
+                        "have to keep everything under control until the",
+                        "All-Clear..."
+                      ]
+                    },
+                    {
+                      "id": "vault111-4-4-5",
+                      "title": "Mutiny",
+                      "body": [
+                        "A faction led by the security personnel have",
+                        "turned on me, demanding they be allowed to leave",
+                        "the Vault. Idiots. I will not open the door to be",
+                        "irradiated to death out there.",
+                        "",
+                        "I'm consolidating the remaining supplies, putting",
+                        "the staff on lockdown. We're going to have to",
+                        "start prioritizing who deserves what little food",
+                        "we have left. I've been too damn generous with the",
+                        "rations.",
+                        "",
+                        "If people don't like it, well, that's fewer mouths",
+                        "to feed..."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "vault111-4-5",
+                  "title": "Open Evacuation Tunnel",
+                  "body": [
+                    "The personnel evacuation tunnel is now open.",
+                    "Remind all staff to be orderly and follow shutdown",
+                    "protocols before exiting and re-sealing Vault 111",
+                    "",
+                    "Please maintain all staff records and research.",
+                    "Report to your local Vault-Tec superiors for",
+                    "debriefing and further instruction."
+                  ],
+                  "action": "Opening Evacuation Tunnel..."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sanctuaryhills",
+          "name": "Sanctuary Hills",
+          "terminals": [
+            {
+              "id": "sanctuaryhills-1",
+              "name": "Ledger Terminal",
+              "entries": [
+                {
+                  "id": "sanctuaryhills-1-1",
+                  "title": "Sanctuary Hills",
+                  "children": [
+                    {
+                      "id": "sanctuaryhills-1-1-1",
+                      "title": "DiPietro",
+                      "body": [
+                        "Totally high-strung and needs to relax. I keep",
+                        "telling him that, offering to help, but so far, no",
+                        "dice. By the looks of the guy, he's self-",
+                        "medicating with pie."
+                      ]
+                    },
+                    {
+                      "id": "sanctuaryhills-1-1-2",
+                      "title": "Baker",
+                      "body": [
+                        "My favorite tin foil hat wearing nut job. Good for",
+                        "7 ampules of Daytripper a week. Guess he's a one-",
+                        "a-day kind of guy. Whatever helps the man groove."
+                      ]
+                    },
+                    {
+                      "id": "sanctuaryhills-1-1-3",
+                      "title": "Rosa",
+                      "body": [
+                        "Still trying to get her some Buffout. Didn't",
+                        "expect the rationing to affect this, but it is",
+                        "what is is."
+                      ]
+                    },
+                    {
+                      "id": "sanctuaryhills-1-1-4",
+                      "title": "Jahani",
+                      "body": [
+                        "He wants something called Psycho. I'm not sure the",
+                        "stuff even exists. And if it does, do I really",
+                        "want this neanderthal using it? Guess it depends",
+                        "on how much he's willing to spend. I'll put some",
+                        "feelers out to my Army connection, see where that",
+                        "goes."
+                      ]
+                    },
+                    {
+                      "id": "sanctuaryhills-1-1-5",
+                      "title": "Russell",
+                      "body": [
+                        "They still owe me for that last X-Cell delivery.",
+                        "Occured to me - was it even for them? Because, so",
+                        "help me God, if I find out they're juicing up",
+                        "those dogs, we're gonna have words about more",
+                        "than the money. But we're probably beyond words",
+                        "anyway. I know they have a floor safe in there -",
+                        "I've seen it. Master bedroom, under the dresser.",
+                        "Can't be that tough to crack."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "sanctuaryhills-1-2",
+                  "title": "Concord",
+                  "children": [
+                    {
+                      "id": "sanctuaryhills-1-2-1",
+                      "title": "O'Keefe",
+                      "body": [
+                        "Still good for a couple hits of Daddy-O a week.",
+                        "Pretentious pseudo-intellectual asshole, but his",
+                        "money's good."
+                      ]
+                    },
+                    {
+                      "id": "sanctuaryhills-1-2-2",
+                      "title": "Williams",
+                      "body": [
+                        "Wants Med-X. As much as I can get. Hasn't told me",
+                        "why, not really my business. Guessing there's some",
+                        "sort of long-term pain management going on.",
+                        "Disease?"
+                      ]
+                    },
+                    {
+                      "id": "sanctuaryhills-1-2-3",
+                      "title": "Anders",
+                      "body": [
+                        "Kids are usually a no-go, but this girl's got",
+                        "style, and she's not interested in getting",
+                        "tweaked. Ordered 20 blood packs. Some Halloween",
+                        "stunt or something. Or hell, maybe she's really a",
+                        "vampire. What do I care - she's got her daddy's",
+                        "money."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "sanctuaryhills-1-3",
+                  "title": "Boston",
+                  "children": [
+                    {
+                      "id": "sanctuaryhills-1-3-1",
+                      "title": "Isaacs",
+                      "body": [
+                        "Some student at C.I.T. - Wants Daytripper, X-Cell",
+                        "and an entire palette (yes, palette) of Mentats.",
+                        "Not sure if he's doing crazy experiments, dealing",
+                        "to the other eggheads, or on the verge of a",
+                        "nervous breakdown. Don't care, so long as the",
+                        "money's good."
+                      ]
+                    },
+                    {
+                      "id": "sanctuaryhills-1-3-2",
+                      "title": "Ward",
+                      "body": [
+                        "Young married couple, good for a couple Daytripper",
+                        "per week. Easy order, cool people, no brainer."
+                      ]
+                    },
+                    {
+                      "id": "sanctuaryhills-1-3-3",
+                      "title": "McDermott",
+                      "body": [
+                        "Cop. Longtime Buffout customer. Running into",
+                        "supply problems. We had a good thing for years,",
+                        "I'd hate to end it now. And I don't exactly want",
+                        "to risk him getting all noble and law-abiding if",
+                        "he can't get what he wants. That would end VERY",
+                        "badly for me."
+                      ]
+                    },
+                    {
+                      "id": "sanctuaryhills-1-3-4",
+                      "title": "Sepulsky",
+                      "body": [
+                        "The old lady has upped her Daddy-O order. Weird",
+                        "but profitable."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "sanctuaryhills-1-4",
+                  "title": "Misc.",
+                  "children": [
+                    {
+                      "id": "sanctuaryhills-1-4-1",
+                      "title": "Malcolm",
+                      "body": [
+                        "Potential new customer in Charlestown. Wants Med-",
+                        "X. Seems oddly desperate. Might be a cop trying",
+                        "too hard - need to move slowly."
+                      ]
+                    },
+                    {
+                      "id": "sanctuaryhills-1-4-2",
+                      "title": "Duchesne",
+                      "body": [
+                        "Underwear model from Braintree. Beautiful,",
+                        "intelligent, totally weird. All she's ever wanted",
+                        "is Stimpaks. 10+ per week. My imagination",
+                        "continues to run wild."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "redrocket",
+          "name": "Red Rocket Truck Stop",
+          "terminals": [
+            {
+              "id": "redrocket-1",
+              "name": "Red Rocket Terminal",
+              "entries": [
+                {
+                  "id": "redrocket-1-1",
+                  "title": "Business Entries",
+                  "children": [
+                    {
+                      "id": "redrocket-1-1-1",
+                      "title": "New Equipment Installed",
+                      "body": [
+                        "Took some wrangling with the head office, but we",
+                        "finally got all the tools we need to machine our",
+                        "own parts. No more having to pay for Corvega",
+                        "factory parts the next time they change the spec",
+                        "on a damn fastener. Just take one we got and trim",
+                        "the excess down until it fits."
+                      ]
+                    },
+                    {
+                      "id": "redrocket-1-1-2",
+                      "title": "Rosa Restoration",
+                      "body": [
+                        "That Rosa Widow in Sanctuary Hills is restoring an",
+                        "old classic Corvega with her son. Nice woman.",
+                        "Pretty. Kid seems like kind of a brat, but I guess",
+                        "that's the point of her doing this project with",
+                        "him.",
+                        "",
+                        "Anyway, she's been doing a hell of a job. I was",
+                        "amazed at how her and the kid have been able",
+                        "to do on their own. The only reason she even came",
+                        "to me, is because the engine is out of her depth.",
+                        "",
+                        "I'm sure we can help her out."
+                      ]
+                    },
+                    {
+                      "id": "redrocket-1-1-3",
+                      "title": "Safe Storage",
+                      "body": [
+                        "Jim-",
+                        "",
+                        "Take care of these barrels before you leave",
+                        "tonight - inspectors are coming first thing in the",
+                        "morning.",
+                        "",
+                        "Just hide them with the others. We'll figure out a",
+                        "longer-term solution later.",
+                        "",
+                        "Hey, if nature's going to favor us with a cave",
+                        "right below the shop, who am I to argue?"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "redrocket-1-2",
+                  "title": "October Service Logs",
+                  "children": [
+                    {
+                      "id": "redrocket-1-2-1",
+                      "title": "Friday, October 1",
+                      "body": [
+                        "Replaced the brakes in 2075 Fusion Flea Supreme."
+                      ]
+                    },
+                    {
+                      "id": "redrocket-1-2-2",
+                      "title": "Wednesday, October 6",
+                      "body": [
+                        "Monthly service on the Vault-Tec van. No major",
+                        "issues with the vehicle, but that rep is an uppity",
+                        "asshole."
+                      ]
+                    },
+                    {
+                      "id": "redrocket-1-2-3",
+                      "title": "Thursday, October 14",
+                      "body": [
+                        "Began work on a late-model motorcycle. Pre-atomic.",
+                        "What seemed to be simply a sticky throttle turned",
+                        "out to be a more serious issue with the cables.",
+                        "They're almost all completely degraded. Will",
+                        "replace with platinum parts."
+                      ]
+                    },
+                    {
+                      "id": "redrocket-1-2-4",
+                      "title": "Monday, October 18",
+                      "body": [
+                        "Coolant leak in one of those new 2077 Corvega",
+                        "coupes. Bubble-top. They don't make them like they",
+                        "used to."
+                      ]
+                    },
+                    {
+                      "id": "redrocket-1-2-5",
+                      "title": "Friday, October 22",
+                      "body": [
+                        "Replaced the atomic alternator in a 2073 Corvega."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "concord",
+          "name": "Concord",
+          "terminals": [
+            {
+              "id": "concord-1",
+              "name": "Computer Terminal",
+              "entries": [
+                {
+                  "id": "concord-1-1",
+                  "title": "Unlock Security Gate",
+                  "body": [""],
+                  "action": "Unlocking..."
+                }
+              ]
+            },
+            {
+              "id": "concord-2",
+              "name": "Museum Operations Terminal",
+              "entries": [
+                {
+                  "id": "concord-2-1",
+                  "title": "Unlock Security Gate",
+                  "body": [""],
+                  "action": "Unlocking..."
+                },
+                {
+                  "id": "concord-2-2",
+                  "title": "Log Entries",
+                  "children": [
+                    {
+                      "id": "concord-2-2-1",
+                      "title": "After-Hours Tomfoolery!",
+                      "body": [
+                        "For the last time, the Redcoat mannequin displays",
+                        "are NOT toy soldiers, and are not to be 'played",
+                        "with' after hours. Two of them have scuffed paint,",
+                        "and this morning one of the foot regiment pieces",
+                        "was missing his arm.",
+                        "",
+                        "This sort of horsing around will not be tolerated.",
+                        "Anyone caught engaging in such behavior will be",
+                        "written up, docked an hour's pay, and charge for",
+                        "damages.",
+                        "",
+                        "- Chief Curator Harold Nash"
+                      ]
+                    },
+                    {
+                      "id": "concort-2-2-2",
+                      "title": "Roaches in the Basement",
+                      "body": [
+                        "Someone get maintenance down in the basement to",
+                        "deal with that roach problem. Do it now, on the",
+                        "down low, while the museum is open. Discretion is",
+                        "key.",
+                        "",
+                        "We cannot afford to close the museum again. Nor is",
+                        "it acceptable for a child to find a cockroach in",
+                        "her hair as she's learning about taxation without",
+                        "representation.",
+                        "",
+                        "- Chief Curator Harold Nash"
+                      ]
+                    },
+                    {
+                      "id": "concord-2-2-3",
+                      "title": "Anchorage Exhibit",
+                      "body": [
+                        "After meeting with the director and board of",
+                        "trustees, I'm afraid I must deliver some rather",
+                        "dire news: Our planned Anchorage exhibit has been",
+                        "put on indefinite hold.",
+                        "",
+                        "It is simply not within the Museum's budget at",
+                        "this time to make the renovations necessary to",
+                        "accommodate such an ambitious endeavor.",
+                        "",
+                        "My thanks to the curatorial and maintenance teams",
+                        "for all the work that's been done thus far.",
+                        "",
+                        "- Chief Curator Harold Nash"
+                      ]
+                    },
+                    {
+                      "id": "concord-2-2-4",
+                      "title": "Final Entry - Sat. October 23, 2077",
+                      "body": [""]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Overwatch Terminal</title>
+    <link rel="stylesheet" href="terminal.css" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  </head>
+  <body>
+    <!-- Sound assets ------------------------------------------------------>
+    <audio id="powerOn" src="sound/sounds_poweron.mp3" preload="auto"></audio>
+    <audio id="powerOff" src="sound/sounds_poweroff.mp3" preload="auto"></audio>
+
+    <!-- hover / click pools -->
+    <audio
+      data-hover
+      src="sound/sounds_ui_hacking_charsingle_01.wav"
+      preload="auto"
+    ></audio>
+    <audio
+      data-hover
+      src="sound/sounds_ui_hacking_charsingle_02.wav"
+      preload="auto"
+    ></audio>
+    <audio
+      data-hover
+      src="sound/sounds_ui_hacking_charsingle_03.wav"
+      preload="auto"
+    ></audio>
+    <audio
+      data-hover
+      src="sound/sounds_ui_hacking_charsingle_04.wav"
+      preload="auto"
+    ></audio>
+    <audio
+      data-hover
+      src="sound/sounds_ui_hacking_charsingle_05.wav"
+      preload="auto"
+    ></audio>
+    <audio
+      data-hover
+      src="sound/sounds_ui_hacking_charsingle_06.wav"
+      preload="auto"
+    ></audio>
+
+    <audio
+      data-click
+      src="sound/sounds_ui_hacking_charenter_01.wav"
+      preload="auto"
+    ></audio>
+    <audio
+      data-click
+      src="sound/sounds_ui_hacking_charenter_02.wav"
+      preload="auto"
+    ></audio>
+    <audio
+      data-click
+      src="sound/sounds_ui_hacking_charenter_03.wav"
+      preload="auto"
+    ></audio>
+
+    <!-- Welcome banner ---------------------------------------------------->
+    Welcome to ROBCO Industries (TM) Termlink<br />
+    Overwatch Program Enabled, browsing all terminals
+
+    <div id="content">
+      <nav id="menu"></nav>
+      <div id="text" class="text"></div>
+    </div>
+
+    <footer>
+      <span id="foottext">> </span>
+      <div id="flasher"></div>
+    </footer>
+
+    <script>
+      (($) => {
+        /* ==================  IIFE  ================== */
+        /* ======  state  ====== */
+        let DB = null;
+        const stack = [];
+        let view = null;
+
+        /* ======  audio  ====== */
+        const hoverPool = $("[data-hover]").get();
+        const clickPool = $("[data-click]").get();
+        const playRand = (arr) => {
+          const el = arr[(Math.random() * arr.length) | 0];
+          try {
+            el.currentTime = 0;
+            el.play();
+          } catch {}
+        };
+
+        /* ======  DOM short-cuts  ====== */
+        const $menu = $("#menu");
+        const $text = $("#text");
+
+        const clearText = () => $text.empty();
+        const hideMenu = () => $menu.hide(); // <<-- added
+        const showMenu = () => $menu.show(); // <<-- added
+
+        const printLines = (lines) => {
+          clearText();
+          (lines || []).forEach((l) => {
+            const div = document.createElement("div");
+            div.innerHTML = /^\s*$/.test(l) ? "&nbsp;" : l;
+            $text.append(div);
+          });
+        };
+        const divider = () => $("<div>").text("────────────");
+        const option = (l, fn) => {
+          const $o = $("<div class=option>").text(`[${l}]`);
+          $o.on("click", () => {
+            playRand(clickPool);
+            setTimeout(fn, 30);
+          });
+          return $o;
+        };
+        const menu = (opts, header) => {
+          $menu.empty().show(); // make sure menu is visible when rebuilt
+          if (header?.length) {
+            $menu.append(
+              $("<div class=text>").append(
+                header.map((l) => $("<div>").text(l))
+              )
+            );
+            $menu.append(divider());
+          }
+          opts.forEach((o) => $menu.append(o));
+        };
+
+        /* ======  router  ====== */
+        const push = (v) => {
+          if (view) stack.push(view);
+          view = v;
+        };
+        const back = () => {
+          if (!stack.length) return;
+          view = stack.pop();
+          showMenu(); // <<-- restore menu visibility
+          route(view, true);
+          $("#foottext").text("> ");
+        };
+        function route(v, replace = false) {
+          if (!replace) push(v);
+          switch (v.type) {
+            case "regions":
+              showRegions();
+              break;
+            case "locations":
+              showLocations(v.data.region);
+              break;
+            case "terminals":
+              showTerminals(v.data.location);
+              break;
+            case "entries":
+              showEntries(v.data.terminal);
+              break;
+            case "entry":
+              showEntry(v.data.entry, v.data.path);
+              break;
+          }
+        }
+
+        /* ======  views  ====== */
+        function showRegions() {
+          clearText();
+          if (!DB?.regions?.length) {
+            menu([
+              option("(No Data)", () => {}),
+              option("Reload", () => loadDB(true)),
+            ]);
+            return;
+          }
+          menu([
+            ...DB.regions.map((r) =>
+              option(r.name, () =>
+                route({ type: "locations", data: { region: r } })
+              )
+            ),
+            option("Exit", exit),
+          ]);
+        }
+        function showLocations(region) {
+          clearText();
+          menu([
+            ...(region.locations || []).map((l) =>
+              option(l.name, () =>
+                route({ type: "terminals", data: { location: l } })
+              )
+            ),
+          ]);
+        }
+        function showTerminals(loc) {
+          clearText();
+          menu([
+            ...(loc.terminals || []).map((t) =>
+              option(t.name, () =>
+                route({ type: "entries", data: { terminal: t } })
+              )
+            ),
+          ]);
+        }
+        function showEntries(term) {
+          clearText();
+          menu([
+            ...(term.entries || []).map((e) =>
+              option(e.title, () =>
+                e.children?.length
+                  ? route({
+                      type: "entries",
+                      data: {
+                        terminal: { name: e.title, entries: e.children },
+                      },
+                    })
+                  : route({
+                      type: "entry",
+                      data: { entry: e, path: [term.name] },
+                    })
+              )
+            ),
+          ]);
+        }
+        function showEntry(entry, path) {
+          hideMenu(); // <<-- hide options while reading
+          printLines(entry.body || []);
+          if (entry.action) {
+            showAction(entry);
+          }
+        }
+        function showAction(entry) {
+          footer = "> " + entry.action;
+          $("#foottext").text(footer);
+        }
+        function hideAction() {
+          $("#foottext").text("> ");
+        }
+        function exit() {
+          try {
+            $("#powerOff")[0].play();
+          } catch {}
+          hideMenu();
+          clearText();
+          stack.length = 0;
+          view = null;
+        }
+
+        /* ======  data  ====== */
+        function loadDB(force = false) {
+          if (DB && !force) {
+            route({ type: "regions" });
+            return;
+          }
+          fetch("terminals.json", { cache: "no-store" })
+            .then((r) => r.json())
+            .then((j) => {
+              DB = j || {};
+              route({ type: "regions" });
+            })
+            .catch(() => {
+              DB = { regions: [] };
+              menu(
+                [option("Retry", () => loadDB(true))],
+                ["ERROR", "Unable to load terminals.json"]
+              );
+            });
+        }
+
+        /* ======  keyboard  ====== */
+        $(document)
+          .on("keydown", (e) => {
+            if (e.key === "Escape") exit();
+            else if (e.key === "Tab") {
+              e.preventDefault();
+              back();
+            }
+          })
+          .on("mouseenter", ".option", function () {
+            const $t = $(this);
+            if (!$t.hasClass("selected")) {
+              $(".option").removeClass("selected");
+              $t.addClass("selected");
+              playRand(hoverPool);
+            }
+          });
+
+        /* ======  boot  ====== */
+        $(() => {
+          try {
+            $("#powerOn")[0].play();
+          } catch {}
+          loadDB();
+        });
+      })(jQuery); /* ==================  /IIFE  ================== */
+    </script>
+  </body>
+</html>
